@@ -1,0 +1,229 @@
+{
+  "model_name": "Logistic Regression",
+  "trained_on": 24,
+  "dataset_overview": {
+    "shape": [
+      24,
+      17
+    ],
+    "columns": [
+      "title",
+      "location",
+      "department",
+      "salary_range",
+      "company_profile",
+      "description",
+      "requirements",
+      "benefits",
+      "employment_type",
+      "required_experience",
+      "required_education",
+      "industry",
+      "function",
+      "telecommuting",
+      "has_company_logo",
+      "has_questions",
+      "fraudulent"
+    ],
+    "dtypes": {
+      "title": "str",
+      "location": "str",
+      "department": "str",
+      "salary_range": "str",
+      "company_profile": "str",
+      "description": "str",
+      "requirements": "str",
+      "benefits": "str",
+      "employment_type": "str",
+      "required_experience": "str",
+      "required_education": "str",
+      "industry": "str",
+      "function": "str",
+      "telecommuting": "int64",
+      "has_company_logo": "int64",
+      "has_questions": "int64",
+      "fraudulent": "int64"
+    },
+    "missing_values": {
+      "title": 0,
+      "location": 0,
+      "department": 0,
+      "salary_range": 0,
+      "company_profile": 0,
+      "description": 0,
+      "requirements": 0,
+      "benefits": 0,
+      "employment_type": 0,
+      "required_experience": 0,
+      "required_education": 0,
+      "industry": 0,
+      "function": 0,
+      "telecommuting": 0,
+      "has_company_logo": 0,
+      "has_questions": 0,
+      "fraudulent": 0
+    },
+    "duplicate_records": 0,
+    "target_distribution": {
+      "0": 13,
+      "1": 11
+    }
+  },
+  "comparison_results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "best_params": {
+        "model__C": 0.5,
+        "model__solver": "liblinear"
+      },
+      "best_cv_score": 1.0
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "best_params": {
+        "model__estimator__C": 0.5
+      },
+      "best_cv_score": 1.0
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "best_params": {
+        "model__alpha": 0.5
+      },
+      "best_cv_score": 1.0
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "best_params": {
+        "model__max_depth": null,
+        "model__min_samples_split": 2
+      },
+      "best_cv_score": 0.96
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "best_params": {
+        "model__learning_rate": 0.05,
+        "model__max_depth": 3
+      },
+      "best_cv_score": 0.96
+    }
+  ],
+  "cross_validation": {
+    "scores": [
+      1.0,
+      0.8,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_accuracy": 0.96,
+    "std_accuracy": 0.08,
+    "folds": 5
+  },
+  "test_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0
+  },
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "roc_curve": {
+    "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "tpr": [
+      0.0,
+      0.5,
+      1.0,
+      1.0
+    ]
+  },
+  "precision_recall_curve": {
+    "precision": [
+      0.4,
+      0.5,
+      0.666667,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "recall": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5,
+      0.0
+    ]
+  },
+  "best_params": {
+    "model__C": 0.5,
+    "model__solver": "liblinear"
+  }
+}

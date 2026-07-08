@@ -1,0 +1,70 @@
+:root {
+    --bg-main: #07111f;
+    --bg-card: rgba(13, 28, 48, 0.78);
+    --bg-accent: linear-gradient(135deg, rgba(69, 196, 176, 0.28), rgba(19, 71, 125, 0.45));
+    --text-main: #edf5ff;
+    --text-muted: #a7bdd8;
+    --border-soft: rgba(255, 255, 255, 0.1);
+    --shadow-soft: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+[data-testid="stAppViewContainer"] {
+    background:
+        radial-gradient(circle at top left, rgba(69, 196, 176, 0.16), transparent 30%),
+        radial-gradient(circle at top right, rgba(255, 107, 107, 0.14), transparent 24%),
+        linear-gradient(160deg, #07111f 0%, #0d1b2c 40%, #111f33 100%);
+    color: var(--text-main);
+}
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, rgba(7, 17, 31, 0.98), rgba(14, 30, 52, 0.96));
+    border-right: 1px solid var(--border-soft);
+}
+
+.glass-card, .metric-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    backdrop-filter: blur(16px);
+    border-radius: 18px;
+    padding: 1.2rem 1.1rem;
+    box-shadow: var(--shadow-soft);
+    margin-bottom: 1rem;
+}
+
+.accent-card {
+    background: var(--bg-accent);
+}
+
+.metric-card h3, .glass-card h3, .metric-card h4 {
+    color: var(--text-main);
+    margin-bottom: 0.35rem;
+}
+
+.metric-card span, .glass-card p, .stCaption {
+    color: var(--text-muted);
+}
+
+div[data-testid="stMetric"] {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 16px;
+    padding: 0.8rem;
+}
+
+.stButton > button, .stDownloadButton > button {
+    border-radius: 999px;
+    border: 1px solid rgba(69, 196, 176, 0.5);
+    background: linear-gradient(135deg, #16314d, #245d78);
+    color: #f8fbff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stButton > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 20px rgba(36, 93, 120, 0.3);
+}
+
+.stTextInput input, .stTextArea textarea, .stSelectbox div[data-baseweb="select"] {
+    background: rgba(9, 22, 39, 0.95);
+    color: var(--text-main);
+}
